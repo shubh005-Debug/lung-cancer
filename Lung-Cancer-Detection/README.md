@@ -86,11 +86,9 @@ Lung-Cancer-Detection/
 
 Run the application:
 
-```bash
-# If using Streamlit
-streamlit run app.py
 
-# If using Flask
+
+# using Flask
 python app.py
 ```
 
